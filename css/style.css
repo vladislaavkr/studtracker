@@ -1,0 +1,66 @@
+:root {
+  --bg-page: #f4f6f9;
+  --bg-surface: #ffffff;
+  --text-main: #1b2430;
+  --accent-primary: #1f5eff;
+  --border-color: #dce3ec;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  color: var(--text-main);
+  background-color: var(--bg-page);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+.site-header {
+  background-color: var(--bg-surface);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 60px;
+  gap: 16px;
+}
+
+.brand-logo {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: var(--accent-primary);
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 16px;
+}
+
+.nav-link {
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+.nav-link.is-active,
+.nav-link:hover {
+  background-color: #eef3ff;
+  color: var(--accent-primary);
+}
