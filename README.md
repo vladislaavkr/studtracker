@@ -14,7 +14,7 @@
 * `tests/testcases.md` — таблиця тест-кейсів для перевірки сайту (ЛР7).
 
 ## Посилання на живий сайт
-Буде додано після розгортання на GitHub Pages (очікувана адреса: `https://vladislaavkr.github.io/studtracker/`).
+[https://vladislaavkr.github.io/studtracker/](https://vladislaavkr.github.io/studtracker/)
 
 ## Автор
 * Крупеня Владислав
