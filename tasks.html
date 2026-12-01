@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>СтудТрекер — Усі завдання</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="index.html">СтудТрекер</a>
+      <nav class="main-nav" aria-label="Головна навігація">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Головна</a></li>
+          <li><a class="nav-link is-active" href="tasks.html">Усі завдання</a></li>
+          <li><a class="nav-link" href="add-task.html">Додати завдання</a></li>
+          <li><a class="nav-link" href="group-overview.html">Група</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="container">
+      <section class="page-head" aria-labelledby="page-title">
+        <div>
+          <h1 id="page-title" class="page-title">Усі навчальні завдання</h1>
+          <p class="page-subtitle">Повний список лабораторних, практичних робіт і підготовки до занять</p>
+        </div>
+        <a class="btn-primary" href="add-task.html">+ Нове завдання</a>
+      </section>
+
+      <section class="filters-bar" aria-label="Фільтри завдань">
+        <button type="button" class="filter-chip is-active">Усі</button>
+        <button type="button" class="filter-chip">Цей тиждень</button>
+        <button type="button" class="filter-chip">Без виконаних</button>
+      </section>
+
+      <section class="tasks-list" aria-label="Повний список завдань">
+        <article class="task-card is-urgent">
+          <div class="task-card-main">
+            <span class="task-subject">Інженерія програмного забезпечення</span>
+            <h2 class="task-title">
+              <a href="task-details.html">Лабораторна робота №4: Git та верстка головної сторінки</a>
+            </h2>
+            <p class="task-meta">Статус: У процесі · Пріоритет: Високий</p>
+          </div>
+          <div class="task-deadline">
+            <span class="deadline-badge is-urgent">Сьогодні / Терміново</span>
+            <time class="deadline-date" datetime="2026-11-30">30.11.2026</time>
+          </div>
+        </article>
+
+        <article class="task-card is-soon">
+          <div class="task-card-main">
+            <span class="task-subject">Лінійна алгебра</span>
+            <h2 class="task-title">
+              <a href="task-details.html">Практична робота: матриці та системи рівнянь</a>
+            </h2>
+            <p class="task-meta">Статус: Не розпочато · Пріоритет: Середній</p>
+          </div>
+          <div class="task-deadline">
+            <span class="deadline-badge is-soon">Найближчі дні</span>
+            <time class="deadline-date" datetime="2026-12-03">03.12.2026</time>
+          </div>
+        </article>
+
+        <article class="task-card">
+          <div class="task-card-main">
+            <span class="task-subject">Історія української державності</span>
+            <h2 class="task-title">
+              <a href="task-details.html">Підготовка конспекту та контрольних питань</a>
+            </h2>
+            <p class="task-meta">Статус: Виконано · Пріоритет: Низький</p>
+          </div>
+          <div class="task-deadline">
+            <span class="deadline-badge">За планом</span>
+            <time class="deadline-date" datetime="2026-12-08">08.12.2026</time>
+          </div>
+        </article>
+
+        <article class="task-card">
+          <div class="task-card-main">
+            <span class="task-subject">Основи ІПЗ</span>
+            <h2 class="task-title">
+              <a href="task-details.html">Лабораторна робота №7: Тестування та тест-кейси</a>
+            </h2>
+            <p class="task-meta">Статус: Виконано · Пріоритет: Високий</p>
+          </div>
+          <div class="task-deadline">
+            <span class="deadline-badge">За планом</span>
+            <time class="deadline-date" datetime="2026-12-15">15.12.2026</time>
+          </div>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">СтудТрекер — навчальний трекер завдань і дедлайнів студента</p>
+      <p class="footer-meta">Крупеня Владислав · Інженерія програмного забезпечення</p>
+    </div>
+  </footer>
+</body>
+</html>

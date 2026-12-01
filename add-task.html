@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>СтудТрекер — Додати завдання</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="index.html">СтудТрекер</a>
+      <nav class="main-nav" aria-label="Головна навігація">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Головна</a></li>
+          <li><a class="nav-link" href="tasks.html">Усі завдання</a></li>
+          <li><a class="nav-link is-active" href="add-task.html">Додати завдання</a></li>
+          <li><a class="nav-link" href="group-overview.html">Група</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="container">
+      <section class="page-head" aria-labelledby="page-title">
+        <div>
+          <h1 id="page-title" class="page-title">Нове навчальне завдання</h1>
+          <p class="page-subtitle">Заповніть поля картки, щоб зафіксувати дедлайн і пріоритет</p>
+        </div>
+        <a class="btn-secondary" href="tasks.html">Назад до списку</a>
+      </section>
+
+      <section class="surface-card" aria-label="Форма створення завдання">
+        <form action="tasks.html" method="get">
+          <div class="form-grid">
+            <div class="form-field">
+              <label class="form-label" for="task-subject">Дисципліна</label>
+              <input class="form-input" id="task-subject" name="subject" type="text" placeholder="Наприклад, Основи ІПЗ" required />
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="task-deadline">Дата дедлайну</label>
+              <input class="form-input" id="task-deadline" name="deadline" type="date" required />
+            </div>
+
+            <div class="form-field is-full">
+              <label class="form-label" for="task-title">Назва завдання</label>
+              <input class="form-input" id="task-title" name="title" type="text" placeholder="Наприклад, Оформити звіт та перевірити сторінки" required />
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="task-priority">Пріоритет</label>
+              <select class="form-select" id="task-priority" name="priority">
+                <option value="Високий">Високий</option>
+                <option value="Середній" selected>Середній</option>
+                <option value="Низький">Низький</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="task-status">Статус</label>
+              <select class="form-select" id="task-status" name="status">
+                <option value="Не розпочато" selected>Не розпочато</option>
+                <option value="У процесі">У процесі</option>
+                <option value="Виконано">Виконано</option>
+              </select>
+            </div>
+
+            <div class="form-field is-full">
+              <label class="form-label" for="task-notes">Нотатки або вимоги</label>
+              <textarea class="form-textarea" id="task-notes" name="notes" rows="4" placeholder="Короткі деталі виконання, посилання або вимоги викладача..."></textarea>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn-primary">Зберегти завдання</button>
+            <button type="reset" class="btn-secondary">Очистити форму</button>
+          </div>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">СтудТрекер — навчальний трекер завдань і дедлайнів студента</p>
+      <p class="footer-meta">Крупеня Владислав · Інженерія програмного забезпечення</p>
+    </div>
+  </footer>
+</body>
+</html>

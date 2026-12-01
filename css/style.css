@@ -17,6 +17,9 @@ body {
   line-height: 1.5;
   color: var(--text-main);
   background-color: var(--bg-page);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
 a {
@@ -26,9 +29,11 @@ a {
 
 .container {
   max-width: 960px;
+  width: 100%;
   margin: 0 auto;
   padding: 0 16px;
 }
+
 .site-header {
   background-color: var(--bg-surface);
   border-bottom: 1px solid var(--border-color);
@@ -38,8 +43,10 @@ a {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
   min-height: 60px;
-  gap: 16px;
+  gap: 12px 16px;
+  padding: 8px 0;
 }
 
 .brand-logo {
@@ -51,12 +58,15 @@ a {
 .nav-list {
   list-style: none;
   display: flex;
-  gap: 16px;
+  flex-wrap: wrap;
+  gap: 8px 12px;
 }
 
 .nav-link {
+  display: inline-block;
   padding: 6px 10px;
   border-radius: 6px;
+  font-size: 0.95rem;
 }
 
 .nav-link.is-active,
@@ -64,14 +74,17 @@ a {
   background-color: #eef3ff;
   color: var(--accent-primary);
 }
+
 .main-content {
   padding: 28px 0 40px;
+  flex: 1 0 auto;
 }
 
 .page-head {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
   gap: 16px;
   margin-bottom: 20px;
 }
@@ -94,10 +107,28 @@ a {
   color: #ffffff;
   font-weight: bold;
   font-size: 0.92rem;
+  border: none;
+  cursor: pointer;
 }
 
 .btn-primary:hover {
   opacity: 0.92;
+}
+
+.btn-secondary {
+  display: inline-block;
+  padding: 9px 14px;
+  border-radius: 8px;
+  background-color: var(--bg-surface);
+  color: var(--text-main);
+  border: 1px solid var(--border-color);
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.btn-secondary:hover {
+  border-color: var(--accent-primary);
+  color: var(--accent-primary);
 }
 
 .filters-bar {
@@ -112,7 +143,14 @@ a {
   border-radius: 999px;
   background-color: var(--bg-surface);
   border: 1px solid var(--border-color);
+  color: var(--text-main);
   font-size: 0.88rem;
+  cursor: pointer;
+}
+
+.filter-chip:hover {
+  border-color: var(--accent-primary);
+  color: var(--accent-primary);
 }
 
 .filter-chip.is-active {
@@ -147,6 +185,10 @@ a {
 
 .task-card.is-soon {
   border-left-color: #dc6803;
+}
+
+.task-card.is-hidden {
+  display: none;
 }
 
 .task-subject {
@@ -202,6 +244,116 @@ a {
   font-size: 0.88rem;
   color: #556273;
 }
+
+.surface-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-field.is-full {
+  grid-column: 1 / -1;
+}
+
+.form-label {
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+.form-input,
+.form-select,
+.form-textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-surface);
+  color: var(--text-main);
+  font-family: inherit;
+  font-size: 0.95rem;
+}
+
+.form-input:focus,
+.form-select:focus,
+.form-textarea:focus {
+  outline: none;
+  border-color: var(--accent-primary);
+}
+
+.form-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.form-notice {
+  margin-top: 14px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background-color: #eef3ff;
+  color: var(--accent-primary);
+  font-size: 0.9rem;
+  display: none;
+}
+
+.form-notice.is-visible {
+  display: block;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.stat-box {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.stat-value {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--accent-primary);
+}
+
+.stat-label {
+  font-size: 0.88rem;
+  color: #556273;
+  margin-top: 4px;
+}
+
+.detail-list {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 10px 16px;
+  margin: 16px 0 20px;
+  font-size: 0.95rem;
+}
+
+.detail-term {
+  color: #556273;
+  font-weight: bold;
+}
+
 .site-footer {
   background-color: var(--bg-surface);
   border-top: 1px solid var(--border-color);
@@ -217,4 +369,25 @@ a {
   gap: 12px;
   font-size: 0.88rem;
   color: #556273;
+}
+
+@media (max-width: 640px) {
+  .task-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .task-deadline {
+    text-align: left;
+  }
+
+  .form-grid,
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .detail-list {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
 }

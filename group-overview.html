@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>СтудТрекер — Група</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="index.html">СтудТрекер</a>
+      <nav class="main-nav" aria-label="Головна навігація">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Головна</a></li>
+          <li><a class="nav-link" href="tasks.html">Усі завдання</a></li>
+          <li><a class="nav-link" href="add-task.html">Додати завдання</a></li>
+          <li><a class="nav-link is-active" href="group-overview.html">Група</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="container">
+      <section class="page-head" aria-labelledby="page-title">
+        <div>
+          <h1 id="page-title" class="page-title">Огляд навчальної групи</h1>
+          <p class="page-subtitle">Спеціальність: Інженерія програмного забезпечення · Спільні контрольні точки</p>
+        </div>
+        <a class="btn-primary" href="add-task.html">+ Нове завдання</a>
+      </section>
+
+      <section class="stats-grid" aria-label="Показники прогресу">
+        <div class="stat-box">
+          <div class="stat-value">4</div>
+          <div class="stat-label">Усього завдань у плані</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-value">2</div>
+          <div class="stat-label">Виконано на поточному етапі</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-value">15.12.2026</div>
+          <div class="stat-label">Найближчий контрольний дедлайн</div>
+        </div>
+      </section>
+
+      <section class="tasks-list" aria-label="Спільні дедлайни">
+        <article class="task-card is-soon">
+          <div class="task-card-main">
+            <span class="task-subject">Основи ІПЗ</span>
+            <h2 class="task-title">
+              <a href="task-details.html">Публікація сайту на GitHub Pages та оформлення документації</a>
+            </h2>
+            <p class="task-meta">Відповідальний: Крупеня Владислав · Статус: У процесі</p>
+          </div>
+          <div class="task-deadline">
+            <span class="deadline-badge is-soon">Найближчі дні</span>
+            <time class="deadline-date" datetime="2026-12-02">02.12.2026</time>
+          </div>
+        </article>
+
+        <article class="task-card">
+          <div class="task-card-main">
+            <span class="task-subject">Основи ІПЗ</span>
+            <h2 class="task-title">
+              <a href="task-details.html">Здача тест-кейсів та звіту з тестування (ЛР7)</a>
+            </h2>
+            <p class="task-meta">Відповідальний: Крупеня Владислав · Статус: Виконано</p>
+          </div>
+          <div class="task-deadline">
+            <span class="deadline-badge">За планом</span>
+            <time class="deadline-date" datetime="2026-12-15">15.12.2026</time>
+          </div>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">СтудТрекер — навчальний трекер завдань і дедлайнів студента</p>
+      <p class="footer-meta">Крупеня Владислав · Інженерія програмного забезпечення</p>
+    </div>
+  </footer>
+</body>
+</html>
